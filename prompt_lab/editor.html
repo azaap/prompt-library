@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إنشاء مطالبة جديدة - معمل المطالبات</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h2><a href="index.html" style="color: white; text-decoration: none;">معمل المطالبات</a></h2>
+            </div>
+            <nav>
+                <div class="user-profile">
+                    <img src="https://via.placeholder.com/40" alt="صورة المستخدم">
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="editor-container">
+            <h2>إنشاء مطالبة جديدة</h2>
+            <form>
+                <div class="form-group">
+                    <label for="prompt-title">العنوان</label>
+                    <input type="text" id="prompt-title" placeholder="أدخل عنوانًا وصفيًا لمطالبتك...">
+                </div>
+                <div class="form-group">
+                    <label for="prompt-text">نص المطالبة</label>
+                    <textarea id="prompt-text" rows="10" placeholder="اكتب نص المطالبة هنا..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="prompt-description">الوصف</label>
+                    <textarea id="prompt-description" rows="3" placeholder="اشرح ما تفعله هذه المطالبة وكيفية استخدامها..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="prompt-tags">الوسوم (مفصولة بفاصلة)</label>
+                    <input type="text" id="prompt-tags" placeholder="python, تلخيص, webdev...">
+                </div>
+                <div class="form-group-inline">
+                    <label>الخصوصية:</label>
+                    <input type="radio" id="private" name="privacy" value="private" checked>
+                    <label for="private">خاص</label>
+                    <input type="radio" id="public" name="privacy" value="public">
+                    <label for="public">عام</label>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="save-btn">حفظ المطالبة</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
